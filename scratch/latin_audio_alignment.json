@@ -1,0 +1,619 @@
+{
+  "metadata": {
+    "source_file": "Latin Recording.m4a",
+    "duration": 200.13999938964844,
+    "language": "latin",
+    "aligned_words_count": 101
+  },
+  "whisper_original_text": "Capitulum quartum, urbes et opida. Roma est urbs. Urbs Roma in Italia est. Quid est Italia? Italia non urbs, sed terra est. In terra Italia sunt moltae urbes. Quid est Roma? Roma est magna urbs in terra Italia. Roma in terra Italia sita est. Molti homines in urbe Roma sunt. Roma non parva, sed magna est. Florentia quoque est urbs in Italia. Et Florentia, et Roma sunt urbes. Florentia et Roma in terra Italia sitae sunt. Moltae urbes in Italia sunt. In urbibus homines habitant. In urbibus molti discipuli sunt. Discipuli in urbe Roma et in urbe Florentia scribunt et legunt. Italia in Europa est. Europa est terra continens. Quid est terra continens? Est terra magna. Europa est terra continens et terra continens est terra magna. Ergo Europa est terra magna. Roma est in Italia et Italia in Europa. Ergo Roma in Europa est. Bogota est urbs magna in Columbia. Bogota in Columbia sita est. Columbia est terra in America. Molti homines in urbe Bogota habitant. Est ne Bogota in Italia? Minime. In Columbia est bot Bogota. Est ne Roma in Columbia? Minime. In Italia Roma est. Italia et Columbia sunt terrae. Bogota et Roma et Florentia sunt urbes. Sunt ne canes in urbibus? Ita. In urbibus molti canes sunt. Sunt ne elefanti in America? Sunt ne elefanti in Europa? Non sunt, sed in Africa elefanti sunt. Sunt ne elefanti in Asia? In Asia coque elefanti sunt. Alexandria est urbs magna in Egipto. Molti homines in urbe Alexandra habitant. Egyptus est terra et Alexandria est urbs. In Africa est Egyptus. Alexandria est in Egipto et Egyptus in Africa. Ergo Alexandria est in Africa. Italia et Columbia et Egyptus sunt terrae. Europa et America et Africa sunt terrae continentes. Molti homines in urbe Alexandria et in urbe Bogota et in urbe Roma habitant. Novum Eboracum est urbs magna in civitatibus forderatis Americae. Novum Eboracum in civitatus forderatis situm est. Civitatis forderatae Americae sunt in America.",
+  "alignment": {
+    "aligned_words": [
+      {
+        "latin_word": "Capitulum",
+        "start": 1.1399999856948853,
+        "end": 1.9800000190734863,
+        "whisper_heard": "Capitulum"
+      },
+      {
+        "latin_word": "Quārtum",
+        "start": 1.9800000190734863,
+        "end": 2.6600000858306885,
+        "whisper_heard": "quartum"
+      },
+      {
+        "latin_word": "Urbēs",
+        "start": 3.3399999141693115,
+        "end": 3.619999885559082,
+        "whisper_heard": "urbes"
+      },
+      {
+        "latin_word": "et",
+        "start": 3.619999885559082,
+        "end": 4.039999961853027,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Oppida",
+        "start": 4.039999961853027,
+        "end": 4.539999961853027,
+        "whisper_heard": "opida"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 6.119999885559082,
+        "end": 6.199999809265137,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "est",
+        "start": 6.199999809265137,
+        "end": 6.699999809265137,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 6.699999809265137,
+        "end": 6.980000019073486,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "Urbs",
+        "start": 8.100000381469727,
+        "end": 8.520000457763672,
+        "whisper_heard": "Urbs"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 8.520000457763672,
+        "end": 8.880000114440918,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 8.880000114440918,
+        "end": 9.180000305175781,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 9.180000305175781,
+        "end": 9.5600004196167,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "est",
+        "start": 9.5600004196167,
+        "end": 10.020000457763672,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Quid",
+        "start": 11.039999961853027,
+        "end": 11.0600004196167,
+        "whisper_heard": "Quid"
+      },
+      {
+        "latin_word": "est",
+        "start": 11.0600004196167,
+        "end": 11.34000015258789,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 11.34000015258789,
+        "end": 11.84000015258789,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 12.65999984741211,
+        "end": 13.15999984741211,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "nōn",
+        "start": 13.15999984741211,
+        "end": 13.579999923706055,
+        "whisper_heard": "non"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 13.579999923706055,
+        "end": 14.119999885559082,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "sed",
+        "start": 14.4399995803833,
+        "end": 14.579999923706055,
+        "whisper_heard": "sed"
+      },
+      {
+        "latin_word": "terra",
+        "start": 14.579999923706055,
+        "end": 15.0,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "est",
+        "start": 15.0,
+        "end": 15.479999542236328,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "In",
+        "start": 16.3799991607666,
+        "end": 16.559999465942383,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 16.559999465942383,
+        "end": 16.8799991607666,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 16.8799991607666,
+        "end": 17.559999465942383,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 17.559999465942383,
+        "end": 17.940000534057617,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "multae",
+        "start": 17.940000534057617,
+        "end": 18.559999465942383,
+        "whisper_heard": "moltae"
+      },
+      {
+        "latin_word": "urbēs",
+        "start": 18.559999465942383,
+        "end": 19.1200008392334,
+        "whisper_heard": "urbes"
+      },
+      {
+        "latin_word": "Quid",
+        "start": 20.459999084472656,
+        "end": 20.559999465942383,
+        "whisper_heard": "Quid"
+      },
+      {
+        "latin_word": "est",
+        "start": 20.559999465942383,
+        "end": 20.860000610351562,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 20.860000610351562,
+        "end": 21.139999389648438,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 22.219999313354492,
+        "end": 22.579999923706055,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "est",
+        "start": 22.579999923706055,
+        "end": 22.899999618530273,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "magna",
+        "start": 22.899999618530273,
+        "end": 23.3799991607666,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 23.3799991607666,
+        "end": 23.780000686645508,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "in",
+        "start": 23.780000686645508,
+        "end": 24.059999465942383,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 24.059999465942383,
+        "end": 24.34000015258789,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 24.34000015258789,
+        "end": 24.899999618530273,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 26.100000381469727,
+        "end": 26.280000686645508,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 26.280000686645508,
+        "end": 26.600000381469727,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 26.600000381469727,
+        "end": 26.8799991607666,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 26.8799991607666,
+        "end": 27.420000076293945,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sita",
+        "start": 27.420000076293945,
+        "end": 27.920000076293945,
+        "whisper_heard": "sita"
+      },
+      {
+        "latin_word": "est",
+        "start": 27.920000076293945,
+        "end": 28.299999237060547,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Multī",
+        "start": 28.299999237060547,
+        "end": 29.65999984741211,
+        "whisper_heard": "Molti"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 29.65999984741211,
+        "end": 30.18000030517578,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "in",
+        "start": 30.18000030517578,
+        "end": 30.479999542236328,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 30.479999542236328,
+        "end": 30.84000015258789,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Rōmā",
+        "start": 30.84000015258789,
+        "end": 31.280000686645508,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 31.280000686645508,
+        "end": 31.739999771118164,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 33.060001373291016,
+        "end": 33.34000015258789,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "nōn",
+        "start": 33.34000015258789,
+        "end": 33.720001220703125,
+        "whisper_heard": "non"
+      },
+      {
+        "latin_word": "parva",
+        "start": 33.720001220703125,
+        "end": 34.29999923706055,
+        "whisper_heard": "parva"
+      },
+      {
+        "latin_word": "sed",
+        "start": 34.63999938964844,
+        "end": 34.81999969482422,
+        "whisper_heard": "sed"
+      },
+      {
+        "latin_word": "magna",
+        "start": 34.81999969482422,
+        "end": 35.36000061035156,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "est",
+        "start": 35.36000061035156,
+        "end": 35.7400016784668,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 36.65999984741211,
+        "end": 37.119998931884766,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "quoque",
+        "start": 37.119998931884766,
+        "end": 37.619998931884766,
+        "whisper_heard": "quoque"
+      },
+      {
+        "latin_word": "est",
+        "start": 37.619998931884766,
+        "end": 37.900001525878906,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 37.900001525878906,
+        "end": 38.220001220703125,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "in",
+        "start": 38.220001220703125,
+        "end": 38.459999084472656,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 38.459999084472656,
+        "end": 38.880001068115234,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "Et",
+        "start": 40.0,
+        "end": 40.15999984741211,
+        "whisper_heard": "Et"
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 40.15999984741211,
+        "end": 40.84000015258789,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "et",
+        "start": 40.880001068115234,
+        "end": 41.18000030517578,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 41.18000030517578,
+        "end": 41.47999954223633,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 41.47999954223633,
+        "end": 41.86000061035156,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "urbēs",
+        "start": 41.86000061035156,
+        "end": 42.380001068115234,
+        "whisper_heard": "urbes"
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 43.380001068115234,
+        "end": 43.939998626708984,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "et",
+        "start": 43.939998626708984,
+        "end": 44.20000076293945,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 44.20000076293945,
+        "end": 44.52000045776367,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 44.52000045776367,
+        "end": 44.91999816894531,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 44.91999816894531,
+        "end": 45.20000076293945,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 45.20000076293945,
+        "end": 45.81999969482422,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sitae",
+        "start": 45.81999969482422,
+        "end": 46.34000015258789,
+        "whisper_heard": "sitae"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 46.34000015258789,
+        "end": 46.68000030517578,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "Multae",
+        "start": 48.0,
+        "end": 48.2400016784668,
+        "whisper_heard": "Moltae"
+      },
+      {
+        "latin_word": "urbēs",
+        "start": 48.2400016784668,
+        "end": 48.7400016784668,
+        "whisper_heard": "urbes"
+      },
+      {
+        "latin_word": "in",
+        "start": 48.7400016784668,
+        "end": 49.119998931884766,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 49.119998931884766,
+        "end": 49.63999938964844,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 49.63999938964844,
+        "end": 50.040000915527344,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "In",
+        "start": 51.540000915527344,
+        "end": 51.540000915527344,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 51.540000915527344,
+        "end": 52.2599983215332,
+        "whisper_heard": "urbibus"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 52.2599983215332,
+        "end": 52.86000061035156,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "habitant",
+        "start": 52.86000061035156,
+        "end": 53.52000045776367,
+        "whisper_heard": "habitant"
+      },
+      {
+        "latin_word": "In",
+        "start": 54.34000015258789,
+        "end": 54.5,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 54.5,
+        "end": 55.119998931884766,
+        "whisper_heard": "urbibus"
+      },
+      {
+        "latin_word": "multī",
+        "start": 55.119998931884766,
+        "end": 55.63999938964844,
+        "whisper_heard": "molti"
+      },
+      {
+        "latin_word": "discipulī",
+        "start": 55.63999938964844,
+        "end": 56.220001220703125,
+        "whisper_heard": "discipuli"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 56.220001220703125,
+        "end": 56.560001373291016,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "Discipulī",
+        "start": 56.560001373291016,
+        "end": 57.900001525878906,
+        "whisper_heard": "Discipuli"
+      },
+      {
+        "latin_word": "in",
+        "start": 57.900001525878906,
+        "end": 58.18000030517578,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 58.18000030517578,
+        "end": 58.47999954223633,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Rōmā",
+        "start": 58.47999954223633,
+        "end": 58.939998626708984,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "et",
+        "start": 58.939998626708984,
+        "end": 59.5,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "in",
+        "start": 59.5,
+        "end": 59.779998779296875,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 59.779998779296875,
+        "end": 60.040000915527344,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Flōrentiā",
+        "start": 60.040000915527344,
+        "end": 60.7400016784668,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "scrībunt",
+        "start": 60.7400016784668,
+        "end": 61.41999816894531,
+        "whisper_heard": "scribunt"
+      },
+      {
+        "latin_word": "et",
+        "start": 61.41999816894531,
+        "end": 61.79999923706055,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "legunt",
+        "start": 61.79999923706055,
+        "end": 62.400001525878906,
+        "whisper_heard": "legunt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1905 @@
+{
+  "metadata": {
+    "source_file": "Latin Recording.mp3",
+    "model": "faster-whisper-large-v3",
+    "language": "la",
+    "language_probability": 1,
+    "duration": 200.18,
+    "aligned_words_count": 315
+  },
+  "alignment": {
+    "aligned_words": [
+      {
+        "latin_word": "Capitulum",
+        "start": 1.04,
+        "end": 1.9,
+        "probability": 0.781
+      },
+      {
+        "latin_word": "quartum.",
+        "start": 1.9,
+        "end": 2.54,
+        "probability": 0.827
+      },
+      {
+        "latin_word": "Urbes",
+        "start": 2.64,
+        "end": 3.4,
+        "probability": 0.835
+      },
+      {
+        "latin_word": "et",
+        "start": 3.4,
+        "end": 3.82,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "opida.",
+        "start": 3.82,
+        "end": 4.42,
+        "probability": 0.958
+      },
+      {
+        "latin_word": "Roma",
+        "start": 5.22,
+        "end": 6.06,
+        "probability": 0.988
+      },
+      {
+        "latin_word": "est",
+        "start": 6.06,
+        "end": 6.34,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbs.",
+        "start": 6.34,
+        "end": 6.86,
+        "probability": 0.986
+      },
+      {
+        "latin_word": "Urbs",
+        "start": 7.58,
+        "end": 8.42,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Roma",
+        "start": 8.42,
+        "end": 8.66,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "in",
+        "start": 8.66,
+        "end": 9.02,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Italia",
+        "start": 9.02,
+        "end": 9.34,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "est.",
+        "start": 9.34,
+        "end": 9.8,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Quid",
+        "start": 10.16,
+        "end": 11.0,
+        "probability": 0.958
+      },
+      {
+        "latin_word": "est",
+        "start": 11.0,
+        "end": 11.18,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Italia?",
+        "start": 11.18,
+        "end": 11.58,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Italia",
+        "start": 12.1,
+        "end": 12.94,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "non",
+        "start": 12.94,
+        "end": 13.3,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbs,",
+        "start": 13.3,
+        "end": 14.08,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "sed",
+        "start": 14.08,
+        "end": 14.42,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "terra",
+        "start": 14.42,
+        "end": 14.82,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "est.",
+        "start": 14.82,
+        "end": 15.2,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "In",
+        "start": 15.82,
+        "end": 16.36,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "terra",
+        "start": 16.36,
+        "end": 16.7,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Italia",
+        "start": 16.7,
+        "end": 17.12,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "sunt",
+        "start": 17.12,
+        "end": 17.74,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "multae",
+        "start": 17.74,
+        "end": 18.4,
+        "probability": 0.749
+      },
+      {
+        "latin_word": "urbes.",
+        "start": 18.4,
+        "end": 18.88,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Quid",
+        "start": 19.72,
+        "end": 20.48,
+        "probability": 0.911
+      },
+      {
+        "latin_word": "est",
+        "start": 20.48,
+        "end": 20.66,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Roma?",
+        "start": 20.66,
+        "end": 21.02,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "Roma",
+        "start": 21.66,
+        "end": 22.42,
+        "probability": 0.97
+      },
+      {
+        "latin_word": "est",
+        "start": 22.42,
+        "end": 22.7,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "magna",
+        "start": 22.7,
+        "end": 23.32,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "urbs",
+        "start": 23.32,
+        "end": 23.7,
+        "probability": 0.988
+      },
+      {
+        "latin_word": "in",
+        "start": 23.7,
+        "end": 23.88,
+        "probability": 0.844
+      },
+      {
+        "latin_word": "terra",
+        "start": 23.88,
+        "end": 24.2,
+        "probability": 0.929
+      },
+      {
+        "latin_word": "Italia.",
+        "start": 24.2,
+        "end": 24.48,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "Roma",
+        "start": 25.32,
+        "end": 26.08,
+        "probability": 0.993
+      },
+      {
+        "latin_word": "in",
+        "start": 26.08,
+        "end": 26.38,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "terra",
+        "start": 26.38,
+        "end": 26.68,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Italia",
+        "start": 26.68,
+        "end": 27.1,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "sita",
+        "start": 27.1,
+        "end": 27.7,
+        "probability": 0.98
+      },
+      {
+        "latin_word": "est.",
+        "start": 27.7,
+        "end": 28.02,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Molti",
+        "start": 28.86,
+        "end": 29.62,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "homines",
+        "start": 29.62,
+        "end": 29.94,
+        "probability": 0.967
+      },
+      {
+        "latin_word": "in",
+        "start": 29.94,
+        "end": 30.32,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 30.32,
+        "end": 30.8,
+        "probability": 0.993
+      },
+      {
+        "latin_word": "Roma",
+        "start": 30.8,
+        "end": 31.08,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 31.08,
+        "end": 31.5,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Roma",
+        "start": 32.48,
+        "end": 33.24,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "non",
+        "start": 33.24,
+        "end": 33.52,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "parva,",
+        "start": 33.52,
+        "end": 34.08,
+        "probability": 0.957
+      },
+      {
+        "latin_word": "sed",
+        "start": 34.24,
+        "end": 34.66,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "magna",
+        "start": 34.66,
+        "end": 35.22,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "est.",
+        "start": 35.22,
+        "end": 35.58,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Florentia",
+        "start": 36.3,
+        "end": 37.06,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "quoque",
+        "start": 37.06,
+        "end": 37.38,
+        "probability": 0.889
+      },
+      {
+        "latin_word": "est",
+        "start": 37.38,
+        "end": 37.76,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbs",
+        "start": 37.76,
+        "end": 38.18,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "in",
+        "start": 38.18,
+        "end": 38.28,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Italia.",
+        "start": 38.28,
+        "end": 38.58,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Et",
+        "start": 39.24,
+        "end": 40.0,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "Florentia",
+        "start": 40.0,
+        "end": 40.78,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "et",
+        "start": 40.78,
+        "end": 40.94,
+        "probability": 0.905
+      },
+      {
+        "latin_word": "Roma",
+        "start": 40.94,
+        "end": 41.3,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "sunt",
+        "start": 41.3,
+        "end": 41.66,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "urbes.",
+        "start": 41.66,
+        "end": 42.2,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Florentia",
+        "start": 43.04,
+        "end": 43.8,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "et",
+        "start": 43.8,
+        "end": 44.04,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Roma",
+        "start": 44.04,
+        "end": 44.38,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "in",
+        "start": 44.38,
+        "end": 44.74,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "terra",
+        "start": 44.74,
+        "end": 45.02,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Italia",
+        "start": 45.02,
+        "end": 45.42,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "sitae",
+        "start": 45.42,
+        "end": 46.22,
+        "probability": 0.874
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 46.22,
+        "end": 46.46,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Multae",
+        "start": 46.46,
+        "end": 48.1,
+        "probability": 0.471
+      },
+      {
+        "latin_word": "urbes",
+        "start": 48.1,
+        "end": 48.56,
+        "probability": 0.903
+      },
+      {
+        "latin_word": "in",
+        "start": 48.56,
+        "end": 48.94,
+        "probability": 0.992
+      },
+      {
+        "latin_word": "Italia",
+        "start": 48.94,
+        "end": 49.36,
+        "probability": 0.985
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 49.36,
+        "end": 49.82,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "In",
+        "start": 50.44,
+        "end": 51.36,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 51.36,
+        "end": 52.18,
+        "probability": 0.993
+      },
+      {
+        "latin_word": "homines",
+        "start": 52.18,
+        "end": 52.68,
+        "probability": 0.85
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 52.68,
+        "end": 53.36,
+        "probability": 0.897
+      },
+      {
+        "latin_word": "In",
+        "start": 53.56,
+        "end": 54.34,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 54.34,
+        "end": 55.08,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "molti",
+        "start": 55.08,
+        "end": 55.6,
+        "probability": 0.928
+      },
+      {
+        "latin_word": "discipuli",
+        "start": 55.6,
+        "end": 56.08,
+        "probability": 0.992
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 56.08,
+        "end": 56.34,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Discipuli",
+        "start": 56.94,
+        "end": 57.86,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "in",
+        "start": 57.86,
+        "end": 58.02,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 58.02,
+        "end": 58.44,
+        "probability": 0.98
+      },
+      {
+        "latin_word": "Roma",
+        "start": 58.44,
+        "end": 58.68,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "et",
+        "start": 58.68,
+        "end": 59.3,
+        "probability": 0.97
+      },
+      {
+        "latin_word": "in",
+        "start": 59.3,
+        "end": 59.56,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "urbe",
+        "start": 59.56,
+        "end": 59.98,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Florentia",
+        "start": 59.98,
+        "end": 60.58,
+        "probability": 0.989
+      },
+      {
+        "latin_word": "scribunt",
+        "start": 60.58,
+        "end": 61.32,
+        "probability": 0.976
+      },
+      {
+        "latin_word": "et",
+        "start": 61.32,
+        "end": 61.58,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "legunt.",
+        "start": 61.58,
+        "end": 62.18,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "Italia",
+        "start": 62.88,
+        "end": 63.8,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "in",
+        "start": 63.8,
+        "end": 64.2,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Europa",
+        "start": 64.2,
+        "end": 64.56,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "est.",
+        "start": 64.56,
+        "end": 65.1,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Europa",
+        "start": 65.24,
+        "end": 66.14,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "est",
+        "start": 66.14,
+        "end": 66.64,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "terra",
+        "start": 66.64,
+        "end": 67.02,
+        "probability": 0.947
+      },
+      {
+        "latin_word": "continens.",
+        "start": 67.02,
+        "end": 67.86,
+        "probability": 0.907
+      },
+      {
+        "latin_word": "Quid",
+        "start": 68.36,
+        "end": 69.28,
+        "probability": 0.964
+      },
+      {
+        "latin_word": "est",
+        "start": 69.28,
+        "end": 69.46,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "terra",
+        "start": 69.46,
+        "end": 69.76,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "continens?",
+        "start": 69.76,
+        "end": 70.64,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Est",
+        "start": 70.76,
+        "end": 71.44,
+        "probability": 0.991
+      },
+      {
+        "latin_word": "terra",
+        "start": 71.44,
+        "end": 71.82,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "magna.",
+        "start": 71.82,
+        "end": 72.38,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Europa",
+        "start": 72.66,
+        "end": 73.56,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "est",
+        "start": 73.56,
+        "end": 73.98,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "terra",
+        "start": 73.98,
+        "end": 74.26,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "continens",
+        "start": 74.26,
+        "end": 75.18,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "et",
+        "start": 75.18,
+        "end": 75.34,
+        "probability": 0.965
+      },
+      {
+        "latin_word": "terra",
+        "start": 75.34,
+        "end": 75.68,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "continens.",
+        "start": 75.68,
+        "end": 76.44,
+        "probability": 0.987
+      },
+      {
+        "latin_word": "Roma",
+        "start": 80.6,
+        "end": 81.44,
+        "probability": 0.014
+      },
+      {
+        "latin_word": "est",
+        "start": 81.44,
+        "end": 82.28,
+        "probability": 0.911
+      },
+      {
+        "latin_word": "in",
+        "start": 82.28,
+        "end": 82.52,
+        "probability": 0.942
+      },
+      {
+        "latin_word": "Italia",
+        "start": 82.52,
+        "end": 82.86,
+        "probability": 0.971
+      },
+      {
+        "latin_word": "et",
+        "start": 82.86,
+        "end": 83.52,
+        "probability": 0.691
+      },
+      {
+        "latin_word": "Italia",
+        "start": 83.52,
+        "end": 83.94,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "in",
+        "start": 83.94,
+        "end": 84.38,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Europa.",
+        "start": 84.38,
+        "end": 84.72,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Ergo",
+        "start": 85.0,
+        "end": 85.84,
+        "probability": 0.97
+      },
+      {
+        "latin_word": "Roma",
+        "start": 85.84,
+        "end": 86.3,
+        "probability": 0.625
+      },
+      {
+        "latin_word": "in",
+        "start": 86.3,
+        "end": 86.7,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Europa",
+        "start": 86.7,
+        "end": 87.04,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "est.",
+        "start": 87.04,
+        "end": 87.46,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 88.18,
+        "end": 89.02,
+        "probability": 0.953
+      },
+      {
+        "latin_word": "est",
+        "start": 89.02,
+        "end": 89.4,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "urbs",
+        "start": 89.4,
+        "end": 89.84,
+        "probability": 0.655
+      },
+      {
+        "latin_word": "magna",
+        "start": 89.84,
+        "end": 90.22,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "in",
+        "start": 90.22,
+        "end": 90.44,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Colombia.",
+        "start": 90.44,
+        "end": 90.72,
+        "probability": 0.811
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 91.46,
+        "end": 92.3,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "in",
+        "start": 92.3,
+        "end": 92.62,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Colombia",
+        "start": 92.62,
+        "end": 93.06,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "sita",
+        "start": 93.06,
+        "end": 93.54,
+        "probability": 0.946
+      },
+      {
+        "latin_word": "est.",
+        "start": 93.54,
+        "end": 93.9,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Colombia",
+        "start": 94.14,
+        "end": 94.98,
+        "probability": 0.945
+      },
+      {
+        "latin_word": "est",
+        "start": 94.98,
+        "end": 95.52,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "terra",
+        "start": 95.52,
+        "end": 95.88,
+        "probability": 0.99
+      },
+      {
+        "latin_word": "in",
+        "start": 95.88,
+        "end": 96.12,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "America.",
+        "start": 96.12,
+        "end": 96.5,
+        "probability": 0.984
+      },
+      {
+        "latin_word": "Molti",
+        "start": 97.54,
+        "end": 98.38,
+        "probability": 0.99
+      },
+      {
+        "latin_word": "homines",
+        "start": 98.38,
+        "end": 98.72,
+        "probability": 0.807
+      },
+      {
+        "latin_word": "in",
+        "start": 98.72,
+        "end": 99.14,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 99.14,
+        "end": 99.52,
+        "probability": 0.988
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 99.52,
+        "end": 100.2,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 100.2,
+        "end": 100.8,
+        "probability": 0.945
+      },
+      {
+        "latin_word": "Estne",
+        "start": 101.38,
+        "end": 102.22,
+        "probability": 0.957
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 102.22,
+        "end": 102.82,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "in",
+        "start": 102.82,
+        "end": 103.04,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Italia?",
+        "start": 103.04,
+        "end": 103.34,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Minime.",
+        "start": 103.74,
+        "end": 104.58,
+        "probability": 0.967
+      },
+      {
+        "latin_word": "In",
+        "start": 104.8,
+        "end": 105.52,
+        "probability": 0.991
+      },
+      {
+        "latin_word": "Colombia",
+        "start": 105.52,
+        "end": 105.98,
+        "probability": 0.984
+      },
+      {
+        "latin_word": "est.",
+        "start": 105.98,
+        "end": 106.44,
+        "probability": 0.857
+      },
+      {
+        "latin_word": "Estne",
+        "start": 107.98,
+        "end": 108.86,
+        "probability": 0.334
+      },
+      {
+        "latin_word": "Roma",
+        "start": 108.86,
+        "end": 109.56,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "in",
+        "start": 109.56,
+        "end": 110.0,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Colombia?",
+        "start": 110.0,
+        "end": 110.4,
+        "probability": 0.866
+      },
+      {
+        "latin_word": "Minime.",
+        "start": 110.84,
+        "end": 111.54,
+        "probability": 0.905
+      },
+      {
+        "latin_word": "In",
+        "start": 111.72,
+        "end": 112.34,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "Italia",
+        "start": 112.34,
+        "end": 112.8,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "Roma",
+        "start": 112.8,
+        "end": 113.28,
+        "probability": 0.974
+      },
+      {
+        "latin_word": "est.",
+        "start": 113.28,
+        "end": 113.78,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Italia",
+        "start": 114.2,
+        "end": 115.08,
+        "probability": 0.97
+      },
+      {
+        "latin_word": "et",
+        "start": 115.08,
+        "end": 115.46,
+        "probability": 0.994
+      },
+      {
+        "latin_word": "Colombia",
+        "start": 115.46,
+        "end": 115.92,
+        "probability": 0.986
+      },
+      {
+        "latin_word": "sunt",
+        "start": 115.92,
+        "end": 116.26,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "terrae.",
+        "start": 116.26,
+        "end": 117.0,
+        "probability": 0.928
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 117.44,
+        "end": 118.32,
+        "probability": 0.98
+      },
+      {
+        "latin_word": "et",
+        "start": 118.32,
+        "end": 118.54,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Roma",
+        "start": 118.54,
+        "end": 118.88,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "et",
+        "start": 118.88,
+        "end": 119.24,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Florentia",
+        "start": 119.24,
+        "end": 119.9,
+        "probability": 0.993
+      },
+      {
+        "latin_word": "sunt",
+        "start": 119.9,
+        "end": 120.22,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "urbes.",
+        "start": 120.22,
+        "end": 120.76,
+        "probability": 0.968
+      },
+      {
+        "latin_word": "Sunt",
+        "start": 121.36,
+        "end": 121.94,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "ne",
+        "start": 121.94,
+        "end": 122.18,
+        "probability": 0.275
+      },
+      {
+        "latin_word": "canes",
+        "start": 122.18,
+        "end": 122.82,
+        "probability": 0.974
+      },
+      {
+        "latin_word": "in",
+        "start": 122.82,
+        "end": 123.02,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbibus?",
+        "start": 123.02,
+        "end": 123.72,
+        "probability": 0.985
+      },
+      {
+        "latin_word": "Ita,",
+        "start": 123.86,
+        "end": 124.54,
+        "probability": 0.839
+      },
+      {
+        "latin_word": "in",
+        "start": 124.72,
+        "end": 125.2,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 125.2,
+        "end": 125.9,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "molti",
+        "start": 125.9,
+        "end": 126.4,
+        "probability": 0.982
+      },
+      {
+        "latin_word": "canes",
+        "start": 126.4,
+        "end": 126.82,
+        "probability": 0.974
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 126.82,
+        "end": 127.08,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Sunt",
+        "start": 127.34,
+        "end": 128.14,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "ne",
+        "start": 128.14,
+        "end": 128.4,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "elefanti",
+        "start": 128.4,
+        "end": 129.06,
+        "probability": 0.989
+      },
+      {
+        "latin_word": "in",
+        "start": 129.06,
+        "end": 129.34,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "America?",
+        "start": 129.34,
+        "end": 129.66,
+        "probability": 0.985
+      },
+      {
+        "latin_word": "Sunt",
+        "start": 130.8,
+        "end": 131.56,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "ne",
+        "start": 131.56,
+        "end": 131.82,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "elefanti",
+        "start": 131.82,
+        "end": 132.46,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "in",
+        "start": 132.46,
+        "end": 132.74,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Europa?",
+        "start": 132.74,
+        "end": 133.04,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Non",
+        "start": 133.92,
+        "end": 134.22,
+        "probability": 0.973
+      },
+      {
+        "latin_word": "sunt,",
+        "start": 134.22,
+        "end": 134.66,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "sed",
+        "start": 134.86,
+        "end": 135.44,
+        "probability": 0.967
+      },
+      {
+        "latin_word": "in",
+        "start": 135.44,
+        "end": 135.64,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Africa",
+        "start": 135.64,
+        "end": 136.06,
+        "probability": 0.987
+      },
+      {
+        "latin_word": "est.",
+        "start": 136.06,
+        "end": 136.44,
+        "probability": 0.418
+      },
+      {
+        "latin_word": "Elefanti",
+        "start": 136.44,
+        "end": 136.9,
+        "probability": 0.667
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 136.9,
+        "end": 137.22,
+        "probability": 0.979
+      },
+      {
+        "latin_word": "Sunt",
+        "start": 137.46,
+        "end": 138.28,
+        "probability": 0.99
+      },
+      {
+        "latin_word": "ne",
+        "start": 138.28,
+        "end": 138.46,
+        "probability": 0.074
+      },
+      {
+        "latin_word": "elefanti",
+        "start": 138.46,
+        "end": 139.06,
+        "probability": 0.99
+      },
+      {
+        "latin_word": "in",
+        "start": 139.06,
+        "end": 139.34,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Asia?",
+        "start": 139.34,
+        "end": 139.7,
+        "probability": 0.991
+      },
+      {
+        "latin_word": "In",
+        "start": 139.96,
+        "end": 140.66,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Asia",
+        "start": 140.66,
+        "end": 141.06,
+        "probability": 0.987
+      },
+      {
+        "latin_word": "quoque",
+        "start": 141.06,
+        "end": 141.46,
+        "probability": 0.837
+      },
+      {
+        "latin_word": "elefanti",
+        "start": 141.46,
+        "end": 142.2,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 142.2,
+        "end": 142.56,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Alexandria",
+        "start": 143.28,
+        "end": 144.16,
+        "probability": 0.851
+      },
+      {
+        "latin_word": "est",
+        "start": 144.16,
+        "end": 144.76,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "urbs",
+        "start": 144.76,
+        "end": 145.16,
+        "probability": 0.965
+      },
+      {
+        "latin_word": "magna",
+        "start": 145.16,
+        "end": 145.66,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "in",
+        "start": 145.66,
+        "end": 145.92,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Egipto.",
+        "start": 145.92,
+        "end": 147.18,
+        "probability": 0.912
+      },
+      {
+        "latin_word": "Molti",
+        "start": 147.7,
+        "end": 148.58,
+        "probability": 0.979
+      },
+      {
+        "latin_word": "homines",
+        "start": 148.58,
+        "end": 148.94,
+        "probability": 0.982
+      },
+      {
+        "latin_word": "in",
+        "start": 148.94,
+        "end": 149.32,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 149.32,
+        "end": 149.76,
+        "probability": 0.988
+      },
+      {
+        "latin_word": "Alexandra",
+        "start": 149.76,
+        "end": 150.24,
+        "probability": 0.97
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 150.24,
+        "end": 151.14,
+        "probability": 0.967
+      },
+      {
+        "latin_word": "Egiptus",
+        "start": 151.86,
+        "end": 152.74,
+        "probability": 0.918
+      },
+      {
+        "latin_word": "est",
+        "start": 152.74,
+        "end": 153.0,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "terra",
+        "start": 153.0,
+        "end": 153.52,
+        "probability": 0.978
+      },
+      {
+        "latin_word": "et",
+        "start": 153.52,
+        "end": 154.08,
+        "probability": 0.783
+      },
+      {
+        "latin_word": "Alexandria",
+        "start": 154.08,
+        "end": 154.58,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "est",
+        "start": 154.58,
+        "end": 155.14,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbs.",
+        "start": 155.14,
+        "end": 155.58,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "In",
+        "start": 155.7,
+        "end": 156.54,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Africa",
+        "start": 156.54,
+        "end": 156.96,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "est",
+        "start": 156.96,
+        "end": 157.48,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Egiptus.",
+        "start": 157.48,
+        "end": 158.26,
+        "probability": 0.987
+      },
+      {
+        "latin_word": "Alexandria",
+        "start": 158.84,
+        "end": 159.72,
+        "probability": 0.985
+      },
+      {
+        "latin_word": "est",
+        "start": 159.72,
+        "end": 160.54,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "in",
+        "start": 160.54,
+        "end": 160.78,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Egipto",
+        "start": 160.78,
+        "end": 161.52,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "et",
+        "start": 161.52,
+        "end": 161.76,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "Egiptus",
+        "start": 161.76,
+        "end": 162.52,
+        "probability": 0.988
+      },
+      {
+        "latin_word": "in",
+        "start": 162.52,
+        "end": 162.7,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Africa.",
+        "start": 162.7,
+        "end": 163.14,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Ergo",
+        "start": 163.46,
+        "end": 164.34,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "Alexandria",
+        "start": 164.34,
+        "end": 164.92,
+        "probability": 0.457
+      },
+      {
+        "latin_word": "est",
+        "start": 164.92,
+        "end": 165.68,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "in",
+        "start": 165.68,
+        "end": 165.86,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Africa.",
+        "start": 165.86,
+        "end": 166.26,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Italia",
+        "start": 167.22,
+        "end": 168.1,
+        "probability": 0.781
+      },
+      {
+        "latin_word": "et",
+        "start": 168.1,
+        "end": 168.42,
+        "probability": 0.969
+      },
+      {
+        "latin_word": "Colombia",
+        "start": 168.42,
+        "end": 168.76,
+        "probability": 0.591
+      },
+      {
+        "latin_word": "et",
+        "start": 168.76,
+        "end": 169.2,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "Egiptus",
+        "start": 169.2,
+        "end": 169.84,
+        "probability": 0.711
+      },
+      {
+        "latin_word": "sunt",
+        "start": 169.84,
+        "end": 170.08,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "terrae.",
+        "start": 170.08,
+        "end": 170.74,
+        "probability": 0.884
+      },
+      {
+        "latin_word": "Europa",
+        "start": 170.98,
+        "end": 171.86,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "et",
+        "start": 171.86,
+        "end": 172.26,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "America",
+        "start": 172.26,
+        "end": 172.7,
+        "probability": 0.973
+      },
+      {
+        "latin_word": "et",
+        "start": 172.7,
+        "end": 173.06,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Africa",
+        "start": 173.06,
+        "end": 173.5,
+        "probability": 0.993
+      },
+      {
+        "latin_word": "sunt",
+        "start": 173.5,
+        "end": 173.94,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "terrae",
+        "start": 173.94,
+        "end": 174.5,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "continentes.",
+        "start": 174.5,
+        "end": 175.52,
+        "probability": 0.598
+      },
+      {
+        "latin_word": "Molti",
+        "start": 176.26,
+        "end": 176.7,
+        "probability": 0.981
+      },
+      {
+        "latin_word": "homines",
+        "start": 176.7,
+        "end": 177.08,
+        "probability": 0.977
+      },
+      {
+        "latin_word": "in",
+        "start": 177.08,
+        "end": 177.44,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 177.44,
+        "end": 177.82,
+        "probability": 0.974
+      },
+      {
+        "latin_word": "Alexandria",
+        "start": 177.82,
+        "end": 178.26,
+        "probability": 0.994
+      },
+      {
+        "latin_word": "et",
+        "start": 178.26,
+        "end": 178.88,
+        "probability": 0.956
+      },
+      {
+        "latin_word": "in",
+        "start": 178.88,
+        "end": 179.04,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 179.04,
+        "end": 179.44,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 179.44,
+        "end": 179.82,
+        "probability": 0.963
+      },
+      {
+        "latin_word": "et",
+        "start": 179.82,
+        "end": 180.18,
+        "probability": 0.998
+      },
+      {
+        "latin_word": "in",
+        "start": 180.18,
+        "end": 180.4,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbe",
+        "start": 180.4,
+        "end": 180.86,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Roma",
+        "start": 180.86,
+        "end": 181.22,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 181.22,
+        "end": 181.88,
+        "probability": 0.942
+      },
+      {
+        "latin_word": "Novum",
+        "start": 182.36,
+        "end": 183.24,
+        "probability": 0.994
+      },
+      {
+        "latin_word": "Eboracum",
+        "start": 183.24,
+        "end": 183.9,
+        "probability": 0.918
+      },
+      {
+        "latin_word": "est",
+        "start": 183.9,
+        "end": 184.22,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "urbs",
+        "start": 184.22,
+        "end": 184.66,
+        "probability": 0.975
+      },
+      {
+        "latin_word": "magna",
+        "start": 184.66,
+        "end": 185.16,
+        "probability": 0.991
+      },
+      {
+        "latin_word": "in",
+        "start": 185.16,
+        "end": 185.38,
+        "probability": 0.996
+      },
+      {
+        "latin_word": "civitatibus",
+        "start": 185.38,
+        "end": 186.42,
+        "probability": 0.912
+      },
+      {
+        "latin_word": "foederatis",
+        "start": 186.42,
+        "end": 187.28,
+        "probability": 0.88
+      },
+      {
+        "latin_word": "Americae.",
+        "start": 187.28,
+        "end": 187.92,
+        "probability": 0.883
+      },
+      {
+        "latin_word": "Novum",
+        "start": 188.72,
+        "end": 189.6,
+        "probability": 0.997
+      },
+      {
+        "latin_word": "Eboracum",
+        "start": 189.6,
+        "end": 190.24,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "in",
+        "start": 190.24,
+        "end": 190.42,
+        "probability": 0.999
+      },
+      {
+        "latin_word": "civitatus",
+        "start": 190.42,
+        "end": 191.16,
+        "probability": 0.944
+      },
+      {
+        "latin_word": "foederatis",
+        "start": 191.16,
+        "end": 193.98,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "situm",
+        "start": 193.98,
+        "end": 194.46,
+        "probability": 0.897
+      },
+      {
+        "latin_word": "est.",
+        "start": 194.46,
+        "end": 194.78,
+        "probability": 1.0
+      },
+      {
+        "latin_word": "Americae",
+        "start": 197.28,
+        "end": 197.94,
+        "probability": 0.473
+      },
+      {
+        "latin_word": "sunt",
+        "start": 197.94,
+        "end": 198.1,
+        "probability": 0.994
+      },
+      {
+        "latin_word": "in",
+        "start": 198.1,
+        "end": 198.42,
+        "probability": 0.995
+      },
+      {
+        "latin_word": "America.",
+        "start": 198.42,
+        "end": 198.76,
+        "probability": 0.973
+      },
+      {
+        "latin_word": "Americae",
+        "start": 199.5,
+        "end": 200.16,
+        "probability": 0.533
+      },
+      {
+        "latin_word": "sunt",
+        "start": 200.16,
+        "end": 200.16,
+        "probability": 0.809
+      },
+      {
+        "latin_word": "in",
+        "start": 200.16,
+        "end": 200.16,
+        "probability": 0.99
+      },
+      {
+        "latin_word": "America.",
+        "start": 200.16,
+        "end": 200.16,
+        "probability": 0.997
+      }
+    ]
+  },
+  "latin_text": "\nCapitulum Quārtum: Urbēs et Oppida\n\nRōma est urbs. Urbs Rōma in Ītaliā est. Quid est Ītalia? Ītalia nōn urbs, sed terra est. In terrā Ītaliā sunt multae urbēs. Quid est Rōma? Rōma est magna urbs in terrā Ītaliā. Rōma in terrā Ītaliā sita est. Multī hominēs in urbe Rōmā sunt. Rōma nōn parva, sed magna est. Flōrentia quoque est urbs in Ītaliā. Et Flōrentia et Rōma sunt urbēs. Flōrentia et Rōma in terrā Ītaliā sitae sunt. Multae urbēs in Ītaliā sunt! In urbibus hominēs habitant. In urbibus multī discipulī sunt. Discipulī in urbe Rōmā et in urbe Flōrentiā scrībunt et legunt.\n\n\nĪtalia in Eurōpā est. Eurōpa est terra continēns. Quid est terra continēns? Est terra magna! Eurōpa est terra continēns, et terra continēns est terra magna, ergō Eurōpa est terra magna. Rōma est in Ītaliā, et Ītalia in Eurōpā, ergō Rōma in Eurōpā est.\n\n\nBogota est urbs magna in Columbiā. Bogota in Columbiā sita est. Columbia est terra in Americā. Multī hominēs in urbe Bogotā habitant. Estne Bogota in Ītaliā? Minimē, in Columbiā est Bogota. Estne Rōma in Columbiā? Minimē, in Ītaliā Rōma est. Ītalia et Columbia sunt terrae. Bogota et Rōma et Flōrentia sunt urbēs.\n\nSuntne canēs in urbibus? Ita, in urbibus multī canēs sunt. Suntne elephantī in Americā? Suntne elephantī in Eurōpā? Nōn sunt, sed in Āfricā elephantī sunt. Suntne elephantī in Asiā? In Asiā quoque elephantī sunt.\n\n\nAlexandrīa est urbs magna in Aegyptō. Multī hominēs in urbe Alexandrīā habitant. Aegyptus est terra, et Alexandrīa est urbs. In Āfricā est Aegyptus. Alexandrīa est in Aegyptō, et Aegyptus in Āfricā: ergō Alexandrīa est in Āfricā.\n\n\nĪtalia et Columbia et Aegyptus sunt terrae. Eurōpa et America et Āfrica sunt terrae continentēs. Multī hominēs in urbe Alexandrīā et in urbe Bogotā et in urbe Rōmā habitant.\n\n\nNovum Eborācum est urbs magna in Cīvitātibus Foederātīs Americae. Novum Eborācum in Civitātibus Foederātīs situm est. Cīvitātēs Foederātae Americae sunt in Americā. Terra magna est. Multae cīvitātēs in terrā sunt, et multae urbēs sunt in cīvitātibus. Novum Eborācum magna urbs est. In urbe Novō Eborācō habitant multī hominēs.\n\nMultae urbēs in Ītaliā sunt, et multae urbēs in Columbiā sunt. Multae in Aegyptō sunt urbēs, et in Americā quoque sunt multae urbēs.\n\n\nArpīnum nōn urbs, sed oppidum est. Quid est oppidum? Oppidum est urbs parva. Paucī hominēs in oppidō habitant. Multī hominēs in urbibus, paucī in oppidīs habitant. Sī multī hominēs in oppidō habitant, est oppidum magnum — et oppidum magnum est urbs!\n\nEstne Rōma oppidum? Minimē. Rōma nōn est oppidum, sed urbs est, ut Flōrentia et Bogota et Alexandrīa. Paucī hominēs in oppidīs habitant, et multī in urbibus. Ut multī hominēs in urbibus, paucī in oppidīs habitant, ita paucī canēs in oppidīs, multī in urbibus habitant. Sunt etiam paucī elephantī in magnīs urbibus!\n\nEstne Arpīnum urbs? Minimē. Arpīnum nōn est urbs sed oppidum, et paucī hominēs in oppidō Arpīnō habitant. Nōn multī sed paucī hominēs in oppidīs habitant. Arpīnum, ut Rōma et Flōrentia, in Ītaliā est. Ergō Arpīnum quoque est in Eurōpā. Multae urbēs et multa oppida in Eurōpā sunt! Sunt quoque multae urbēs et multa oppida in Āfricā.\n\n\nIn terrīs sunt multae urbēs et oppida multa. In urbibus habitant multī hominēs. In oppidīs nōn multī sed paucī hominēs habitant.\n\n❦\n\n\nMagister: Salvēte, discipulī!\n\n\nDiscipulī: Salvē, magister!\n\n\nMagister: Nōmen mihi est Tullius. Ego sum magister, vōs discipulī estis. Quid tibi est nōmen, discipula?\n\n\nCorinna: Nōmen mihi est Corinna. Salvē, magister!\n\n\nMagister: Salvē, Corinna! Ut valēs?\n\n\nCorinna: Bene valeō, grātiās.\n\n\nMagister: Ego sum magister. Ego doceō. Quis es tū?\n\n\nCorinna: Corinna sum. Ego sum discipula: studeō et discō. Nāta sum vīgintī annōs.\n\n\nMagister: Ubī habitās?\n\n\nCorinna: In Columbiā habitō. Fēmina Columbiāna sum.\n\n\nMagister: Ubī in Columbiā habitās?\n\n\nCorinna: In urbē Bogotā habitō.\n\n\nMagister: Nōnne Columbia est magna terra?\n\n\nCorinna: Ita! Magna est Columbia. Sunt in Columbiā multae urbēs.\n\n\nMagister: Nōnne sunt urbēs in Columbiā magnae?\n\n\nCorinna: Ita. Multae urbēs Columbiānae sunt magnae. Sunt quoque multa parva oppida in Columbiā.\n\n\nMagister: Grātiās, Corinna! Quid tibi est nōmen?\n\n\nMārcus: Nōmen mihi est Mārcus. Salvē, magister!\n\n\nMagister: Salvē et tū, Mārce! Ut valēs?\n\n\nMārcus: Bene valeō, grātiās.\n\n\nMagister: Ego sum magister. Quis es tū?\n\n\nMārcus: Mārcus sum. Ego sum discipulus. Nātus sum vīgintī duōs annōs.\n\n\nMagister: Ubī habitās?\n\n\nMārcus: In Americā habitō. Vir Americānus sum.\n\n\nMagister: Ubī in Americā habitās?\n\n\nMārcus: In urbe Novō Eborācō habitō.\n\n\nMagister: Nōnne est Novum Eborācum magna urbs?\n\n\nMārcus: Ita. Magna urbs est. Sunt in Americā multae urbēs.\n\n\nMagister: Nōnne sunt urbēs in Americā magnae?\n\n\nMārcus: Ita. Urbēs Americānae sunt magnae. Sunt etiam multa oppida in Americā. America magna terra est.\n\n\nMagister: Grātiās, Mārce!"
+}

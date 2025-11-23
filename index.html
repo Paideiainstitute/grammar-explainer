@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Latin Grammar Animation Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <h1>Latin Grammar Explainer - Chapter 4: Urbēs et Oppida</h1>
+
+  <!-- Audio Player -->
+  <div class="audio-player">
+    <audio id="latinAudio" src="Latin Recording.mp3" preload="metadata"></audio>
+    <button id="playPauseBtn" class="play-pause-btn">▶ Play</button>
+    <div class="audio-progress">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+    <div class="audio-time">
+      <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+    </div>
+  </div>
+
+  <div class="main-container">
+    <!-- Reader Mode: Full Text -->
+    <div id="readerMode" class="reader-pane">
+      <div class="instructions">
+        <p><strong>Click ▶ Play</strong> to hear the audio with synchronized highlighting. <strong>Double-click</strong> any word for definition and audio options. <strong>Single-click bold words</strong> to see glosses.</p>
+      </div>
+      <div id="fullText" class="full-text"></div>
+    </div>
+
+    <!-- Glosses Pane with Tabs -->
+    <div class="glosses-pane">
+      <div class="glosses-tabs">
+        <button class="glosses-tab active" data-tab="glosses">Glosses</button>
+        <button class="glosses-tab" data-tab="grammar">Grammar</button>
+      </div>
+
+      <!-- Glosses Tab Content -->
+      <div id="glossesTabContent" class="tab-content active">
+        <div id="glossesList"></div>
+      </div>
+
+      <!-- Grammar Tab Content -->
+      <div id="grammarTabContent" class="tab-content">
+        <div id="grammarList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Explainer Modal: Sentence Analysis -->
+  <div id="explainerModal" class="explainer-modal" style="display: none;">
+    <div class="explainer-modal-content">
+      <button class="modal-close" id="closeExplainer">×</button>
+
+      <div class="sentence-nav">
+        <button id="prevSentenceBtn">◀ Previous Sentence</button>
+        <div id="sentenceIndicator" class="sentence-indicator"></div>
+        <button id="nextSentenceBtn">Next Sentence ▶</button>
+      </div>
+
+      <div id="sentence" class="sentence-container"></div>
+      <div id="caption" class="caption"></div>
+
+      <div class="controls">
+        <div>
+          <button id="prevBtn">◀ Prev Word</button>
+          <button id="nextBtn">Next Word ▶</button>
+        </div>
+        <div id="stepIndicator" class="step-indicator"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Word Popup -->
+  <div id="wordPopup" class="word-popup" style="display: none;">
+    <div class="popup-content">
+      <button class="popup-close" id="popupClose">×</button>
+      <div class="popup-word" id="popupWord"></div>
+      <div class="popup-definition" id="popupDefinition"></div>
+      <div class="popup-grammar" id="popupGrammar"></div>
+      <div class="popup-buttons">
+        <button class="popup-listen-btn" id="popupListenBtn">🔊 Listen to this sentence</button>
+        <button class="popup-explain-btn" id="popupExplainBtn">Explain this sentence →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>

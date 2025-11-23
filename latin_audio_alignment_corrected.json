@@ -1,0 +1,1876 @@
+{
+  "metadata": {
+    "source_file": "Latin Recording.mp3",
+    "model": "faster-whisper-large-v3",
+    "language": "la",
+    "language_probability": 1,
+    "duration": 200.18,
+    "aligned_words_count": 310,
+    "corrected": true,
+    "macrons_added": true
+  },
+  "alignment": {
+    "aligned_words": [
+      {
+        "latin_word": "Capitulum",
+        "start": 1.04,
+        "end": 1.47,
+        "whisper_heard": "Capitulum"
+      },
+      {
+        "latin_word": "Quārtum:",
+        "start": 1.47,
+        "end": 1.9,
+        "whisper_heard": "quartum."
+      },
+      {
+        "latin_word": "Urbēs",
+        "start": 2.64,
+        "end": 3.02,
+        "whisper_heard": "Urbes"
+      },
+      {
+        "latin_word": "et",
+        "start": 3.02,
+        "end": 3.4,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Oppida",
+        "start": 3.4,
+        "end": 4.42,
+        "whisper_heard": "opida."
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 5.22,
+        "end": 5.64,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "est",
+        "start": 5.64,
+        "end": 6.06,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs.",
+        "start": 6.06,
+        "end": 6.86,
+        "whisper_heard": "urbs."
+      },
+      {
+        "latin_word": "Urbs",
+        "start": 7.58,
+        "end": 7.92,
+        "whisper_heard": "Urbs"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 7.92,
+        "end": 8.42,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 8.42,
+        "end": 8.66,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 8.66,
+        "end": 9.34,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "est.",
+        "start": 9.34,
+        "end": 9.8,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Quid",
+        "start": 10.16,
+        "end": 11.0,
+        "whisper_heard": "Quid"
+      },
+      {
+        "latin_word": "est",
+        "start": 11.0,
+        "end": 11.18,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Ītalia?",
+        "start": 11.18,
+        "end": 11.58,
+        "whisper_heard": "Italia?"
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 12.1,
+        "end": 12.52,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "nōn",
+        "start": 12.52,
+        "end": 12.94,
+        "whisper_heard": "non"
+      },
+      {
+        "latin_word": "urbs,",
+        "start": 12.94,
+        "end": 13.3,
+        "whisper_heard": "urbs,"
+      },
+      {
+        "latin_word": "sed",
+        "start": 13.3,
+        "end": 14.08,
+        "whisper_heard": "sed"
+      },
+      {
+        "latin_word": "terra",
+        "start": 14.08,
+        "end": 14.42,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "est.",
+        "start": 14.42,
+        "end": 15.2,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "In",
+        "start": 15.82,
+        "end": 16.1,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 16.1,
+        "end": 16.36,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 16.36,
+        "end": 17.12,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 17.12,
+        "end": 17.74,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "multae",
+        "start": 17.74,
+        "end": 18.4,
+        "whisper_heard": "multae"
+      },
+      {
+        "latin_word": "urbēs.",
+        "start": 18.4,
+        "end": 18.88,
+        "whisper_heard": "urbes."
+      },
+      {
+        "latin_word": "Quid",
+        "start": 19.72,
+        "end": 20.1,
+        "whisper_heard": "Quid"
+      },
+      {
+        "latin_word": "est",
+        "start": 20.1,
+        "end": 20.48,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Rōma?",
+        "start": 20.48,
+        "end": 21.02,
+        "whisper_heard": "Roma?"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 21.66,
+        "end": 22.04,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "est",
+        "start": 22.04,
+        "end": 22.42,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "magna",
+        "start": 22.42,
+        "end": 22.7,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 22.7,
+        "end": 23.32,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "in",
+        "start": 23.32,
+        "end": 23.7,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 23.7,
+        "end": 24.2,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā.",
+        "start": 24.2,
+        "end": 24.48,
+        "whisper_heard": "Italia."
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 25.32,
+        "end": 25.7,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 25.7,
+        "end": 26.08,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 26.08,
+        "end": 26.38,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 26.38,
+        "end": 27.1,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sita",
+        "start": 27.1,
+        "end": 27.7,
+        "whisper_heard": "sita"
+      },
+      {
+        "latin_word": "est.",
+        "start": 27.7,
+        "end": 28.02,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Multī",
+        "start": 28.86,
+        "end": 29.24,
+        "whisper_heard": "Molti"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 29.24,
+        "end": 29.62,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "in",
+        "start": 29.62,
+        "end": 29.94,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 29.94,
+        "end": 30.32,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Rōmā",
+        "start": 30.32,
+        "end": 30.8,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 30.8,
+        "end": 31.5,
+        "whisper_heard": "sunt."
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 32.48,
+        "end": 32.86,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "nōn",
+        "start": 32.86,
+        "end": 33.24,
+        "whisper_heard": "non"
+      },
+      {
+        "latin_word": "parva,",
+        "start": 33.24,
+        "end": 33.52,
+        "whisper_heard": "parva,"
+      },
+      {
+        "latin_word": "sed",
+        "start": 33.52,
+        "end": 34.08,
+        "whisper_heard": "sed"
+      },
+      {
+        "latin_word": "magna",
+        "start": 34.08,
+        "end": 34.66,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "est.",
+        "start": 34.66,
+        "end": 35.58,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 36.3,
+        "end": 36.68,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "quoque",
+        "start": 36.68,
+        "end": 37.06,
+        "whisper_heard": "quoque"
+      },
+      {
+        "latin_word": "est",
+        "start": 37.06,
+        "end": 37.38,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 37.38,
+        "end": 37.76,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "in",
+        "start": 37.76,
+        "end": 38.18,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā.",
+        "start": 38.18,
+        "end": 38.58,
+        "whisper_heard": "Italia."
+      },
+      {
+        "latin_word": "Et",
+        "start": 39.24,
+        "end": 39.62,
+        "whisper_heard": "Et"
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 39.62,
+        "end": 40.0,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "et",
+        "start": 40.0,
+        "end": 40.78,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 40.78,
+        "end": 41.3,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 41.3,
+        "end": 41.66,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "urbēs.",
+        "start": 41.66,
+        "end": 42.2,
+        "whisper_heard": "urbes."
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 43.04,
+        "end": 43.42,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "et",
+        "start": 43.42,
+        "end": 43.8,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 43.8,
+        "end": 44.38,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 44.38,
+        "end": 44.74,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "terrā",
+        "start": 44.74,
+        "end": 45.02,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 45.02,
+        "end": 45.42,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sitae",
+        "start": 45.42,
+        "end": 46.22,
+        "whisper_heard": "sitae"
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 46.22,
+        "end": 46.46,
+        "whisper_heard": "sunt."
+      },
+      {
+        "latin_word": "Multae",
+        "start": 46.46,
+        "end": 47.28,
+        "whisper_heard": "Multae"
+      },
+      {
+        "latin_word": "urbēs",
+        "start": 47.28,
+        "end": 48.1,
+        "whisper_heard": "urbes"
+      },
+      {
+        "latin_word": "in",
+        "start": 48.1,
+        "end": 48.56,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 48.56,
+        "end": 49.36,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "sunt!",
+        "start": 49.36,
+        "end": 49.82,
+        "whisper_heard": "sunt."
+      },
+      {
+        "latin_word": "In",
+        "start": 50.44,
+        "end": 50.9,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 50.9,
+        "end": 51.36,
+        "whisper_heard": "urbibus"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 51.36,
+        "end": 52.18,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 52.18,
+        "end": 53.36,
+        "whisper_heard": "habitant."
+      },
+      {
+        "latin_word": "In",
+        "start": 53.56,
+        "end": 54.34,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 54.34,
+        "end": 55.08,
+        "whisper_heard": "urbibus"
+      },
+      {
+        "latin_word": "multī",
+        "start": 55.08,
+        "end": 55.34,
+        "whisper_heard": "molti"
+      },
+      {
+        "latin_word": "discipulī",
+        "start": 55.34,
+        "end": 56.08,
+        "whisper_heard": "discipuli"
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 56.08,
+        "end": 56.34,
+        "whisper_heard": "sunt."
+      },
+      {
+        "latin_word": "Discipulī",
+        "start": 56.94,
+        "end": 57.4,
+        "whisper_heard": "Discipuli"
+      },
+      {
+        "latin_word": "in",
+        "start": 57.4,
+        "end": 57.86,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 57.86,
+        "end": 58.02,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Rōmā",
+        "start": 58.02,
+        "end": 58.44,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "et",
+        "start": 58.44,
+        "end": 58.68,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "in",
+        "start": 58.68,
+        "end": 59.3,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 59.3,
+        "end": 59.56,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Flōrentiā",
+        "start": 59.56,
+        "end": 59.98,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "scrībunt",
+        "start": 59.98,
+        "end": 60.58,
+        "whisper_heard": "scribunt"
+      },
+      {
+        "latin_word": "et",
+        "start": 60.58,
+        "end": 61.32,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "legunt.",
+        "start": 61.32,
+        "end": 62.18,
+        "whisper_heard": "legunt."
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 62.88,
+        "end": 63.34,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "in",
+        "start": 63.34,
+        "end": 63.8,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Eurōpā",
+        "start": 63.8,
+        "end": 64.2,
+        "whisper_heard": "Europa"
+      },
+      {
+        "latin_word": "est.",
+        "start": 64.2,
+        "end": 65.1,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Eurōpa",
+        "start": 65.24,
+        "end": 65.69,
+        "whisper_heard": "Europa"
+      },
+      {
+        "latin_word": "est",
+        "start": 65.69,
+        "end": 66.14,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "terra",
+        "start": 66.14,
+        "end": 66.64,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "continēns.",
+        "start": 66.64,
+        "end": 67.86,
+        "whisper_heard": "continens."
+      },
+      {
+        "latin_word": "Quid",
+        "start": 68.36,
+        "end": 68.82,
+        "whisper_heard": "Quid"
+      },
+      {
+        "latin_word": "est",
+        "start": 68.82,
+        "end": 69.28,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "terra",
+        "start": 69.28,
+        "end": 69.46,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "continēns?",
+        "start": 69.46,
+        "end": 70.64,
+        "whisper_heard": "continens?"
+      },
+      {
+        "latin_word": "Est",
+        "start": 70.76,
+        "end": 71.1,
+        "whisper_heard": "Est"
+      },
+      {
+        "latin_word": "terra",
+        "start": 71.1,
+        "end": 71.44,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "magna!",
+        "start": 71.44,
+        "end": 72.38,
+        "whisper_heard": "magna."
+      },
+      {
+        "latin_word": "Eurōpa",
+        "start": 72.66,
+        "end": 73.11,
+        "whisper_heard": "Europa"
+      },
+      {
+        "latin_word": "est",
+        "start": 73.11,
+        "end": 73.56,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "terra",
+        "start": 73.56,
+        "end": 73.98,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "continēns,",
+        "start": 73.98,
+        "end": 74.72,
+        "whisper_heard": "continens"
+      },
+      {
+        "latin_word": "et",
+        "start": 74.72,
+        "end": 75.18,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "terra",
+        "start": 75.18,
+        "end": 75.34,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "continēns",
+        "start": 75.34,
+        "end": 75.68,
+        "whisper_heard": "continens."
+      },
+      {
+        "latin_word": "est",
+        "start": 75.68,
+        "end": 76.44,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 80.6,
+        "end": 81.02,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "est",
+        "start": 81.02,
+        "end": 81.44,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "in",
+        "start": 81.44,
+        "end": 82.28,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā,",
+        "start": 82.28,
+        "end": 82.86,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "et",
+        "start": 82.86,
+        "end": 83.52,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 83.52,
+        "end": 83.94,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "in",
+        "start": 83.94,
+        "end": 84.38,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Eurōpā,",
+        "start": 84.38,
+        "end": 84.72,
+        "whisper_heard": "Europa."
+      },
+      {
+        "latin_word": "ergō",
+        "start": 85.0,
+        "end": 85.42,
+        "whisper_heard": "Ergo"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 85.42,
+        "end": 85.84,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 85.84,
+        "end": 86.3,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Eurōpā",
+        "start": 86.3,
+        "end": 87.04,
+        "whisper_heard": "Europa"
+      },
+      {
+        "latin_word": "est.",
+        "start": 87.04,
+        "end": 87.46,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 88.18,
+        "end": 88.6,
+        "whisper_heard": "Bogota"
+      },
+      {
+        "latin_word": "est",
+        "start": 88.6,
+        "end": 89.02,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 89.02,
+        "end": 89.4,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "magna",
+        "start": 89.4,
+        "end": 89.84,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "in",
+        "start": 89.84,
+        "end": 90.22,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Columbiā.",
+        "start": 90.22,
+        "end": 90.72,
+        "whisper_heard": "Colombia."
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 91.46,
+        "end": 91.94,
+        "whisper_heard": "Bogota"
+      },
+      {
+        "latin_word": "in",
+        "start": 91.94,
+        "end": 92.3,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Columbiā",
+        "start": 92.3,
+        "end": 93.06,
+        "whisper_heard": "Colombia"
+      },
+      {
+        "latin_word": "sita",
+        "start": 93.06,
+        "end": 93.54,
+        "whisper_heard": "sita"
+      },
+      {
+        "latin_word": "est.",
+        "start": 93.54,
+        "end": 93.9,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Columbia",
+        "start": 94.14,
+        "end": 94.56,
+        "whisper_heard": "Colombia"
+      },
+      {
+        "latin_word": "est",
+        "start": 94.56,
+        "end": 94.98,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "terra",
+        "start": 94.98,
+        "end": 95.52,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "in",
+        "start": 95.52,
+        "end": 95.88,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Americā.",
+        "start": 95.88,
+        "end": 96.5,
+        "whisper_heard": "America."
+      },
+      {
+        "latin_word": "Multī",
+        "start": 97.54,
+        "end": 97.96,
+        "whisper_heard": "Molti"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 97.96,
+        "end": 98.38,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "in",
+        "start": 98.38,
+        "end": 98.72,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 98.72,
+        "end": 99.14,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Bogotā",
+        "start": 99.14,
+        "end": 99.52,
+        "whisper_heard": "Bogota"
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 99.52,
+        "end": 100.8,
+        "whisper_heard": "habitant."
+      },
+      {
+        "latin_word": "Estne",
+        "start": 101.38,
+        "end": 101.8,
+        "whisper_heard": "Estne"
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 101.8,
+        "end": 102.22,
+        "whisper_heard": "Bogota"
+      },
+      {
+        "latin_word": "in",
+        "start": 102.22,
+        "end": 102.82,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā?",
+        "start": 102.82,
+        "end": 103.34,
+        "whisper_heard": "Italia?"
+      },
+      {
+        "latin_word": "Minimē,",
+        "start": 103.74,
+        "end": 104.16,
+        "whisper_heard": "Minime."
+      },
+      {
+        "latin_word": "in",
+        "start": 104.16,
+        "end": 104.8,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Columbiā",
+        "start": 104.8,
+        "end": 105.52,
+        "whisper_heard": "Colombia"
+      },
+      {
+        "latin_word": "est",
+        "start": 105.52,
+        "end": 106.44,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Bogota.",
+        "start": 106.44,
+        "end": 106.44,
+        "whisper_heard": "Bogota."
+      },
+      {
+        "latin_word": "Estne",
+        "start": 107.98,
+        "end": 108.42,
+        "whisper_heard": "Estne"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 108.42,
+        "end": 108.86,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "in",
+        "start": 108.86,
+        "end": 109.56,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Columbiā?",
+        "start": 109.56,
+        "end": 110.4,
+        "whisper_heard": "Colombia?"
+      },
+      {
+        "latin_word": "Minimē,",
+        "start": 110.84,
+        "end": 111.28,
+        "whisper_heard": "Minime."
+      },
+      {
+        "latin_word": "in",
+        "start": 111.28,
+        "end": 111.72,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Ītaliā",
+        "start": 111.72,
+        "end": 112.34,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 112.34,
+        "end": 112.8,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "est.",
+        "start": 112.8,
+        "end": 113.78,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 114.2,
+        "end": 114.64,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "et",
+        "start": 114.64,
+        "end": 115.08,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Columbia",
+        "start": 115.08,
+        "end": 115.46,
+        "whisper_heard": "Colombia"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 115.46,
+        "end": 115.92,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "terrae.",
+        "start": 115.92,
+        "end": 117.0,
+        "whisper_heard": "terrae."
+      },
+      {
+        "latin_word": "Bogota",
+        "start": 117.44,
+        "end": 117.88,
+        "whisper_heard": "Bogota"
+      },
+      {
+        "latin_word": "et",
+        "start": 117.88,
+        "end": 118.32,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Rōma",
+        "start": 118.32,
+        "end": 118.54,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "et",
+        "start": 118.54,
+        "end": 118.88,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Flōrentia",
+        "start": 118.88,
+        "end": 119.9,
+        "whisper_heard": "Florentia"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 119.9,
+        "end": 120.22,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "urbēs.",
+        "start": 120.22,
+        "end": 120.76,
+        "whisper_heard": "urbes."
+      },
+      {
+        "latin_word": "Suntne",
+        "start": 121.36,
+        "end": 121.94,
+        "whisper_heard": "Sunt"
+      },
+      {
+        "latin_word": "canēs",
+        "start": 121.94,
+        "end": 122.82,
+        "whisper_heard": "canes"
+      },
+      {
+        "latin_word": "in",
+        "start": 122.82,
+        "end": 123.02,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbibus?",
+        "start": 123.02,
+        "end": 123.72,
+        "whisper_heard": "urbibus?"
+      },
+      {
+        "latin_word": "Ita,",
+        "start": 123.86,
+        "end": 124.54,
+        "whisper_heard": "Ita,"
+      },
+      {
+        "latin_word": "in",
+        "start": 124.72,
+        "end": 125.2,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbibus",
+        "start": 125.2,
+        "end": 125.9,
+        "whisper_heard": "urbibus"
+      },
+      {
+        "latin_word": "multī",
+        "start": 125.9,
+        "end": 126.4,
+        "whisper_heard": "molti"
+      },
+      {
+        "latin_word": "canēs",
+        "start": 126.4,
+        "end": 126.82,
+        "whisper_heard": "canes"
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 126.82,
+        "end": 127.08,
+        "whisper_heard": "sunt."
+      },
+      {
+        "latin_word": "Suntne",
+        "start": 127.34,
+        "end": 128.14,
+        "whisper_heard": "Sunt"
+      },
+      {
+        "latin_word": "elephantī",
+        "start": 128.14,
+        "end": 129.06,
+        "whisper_heard": "elefanti"
+      },
+      {
+        "latin_word": "in",
+        "start": 129.06,
+        "end": 129.34,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Americā?",
+        "start": 129.34,
+        "end": 129.66,
+        "whisper_heard": "America?"
+      },
+      {
+        "latin_word": "Suntne",
+        "start": 130.8,
+        "end": 131.56,
+        "whisper_heard": "Sunt"
+      },
+      {
+        "latin_word": "elephantī",
+        "start": 131.56,
+        "end": 132.46,
+        "whisper_heard": "elefanti"
+      },
+      {
+        "latin_word": "in",
+        "start": 132.46,
+        "end": 132.74,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Eurōpā?",
+        "start": 132.74,
+        "end": 133.04,
+        "whisper_heard": "Europa?"
+      },
+      {
+        "latin_word": "Nōn",
+        "start": 133.92,
+        "end": 134.22,
+        "whisper_heard": "Non"
+      },
+      {
+        "latin_word": "sunt,",
+        "start": 134.22,
+        "end": 134.66,
+        "whisper_heard": "sunt,"
+      },
+      {
+        "latin_word": "sed",
+        "start": 134.86,
+        "end": 135.44,
+        "whisper_heard": "sed"
+      },
+      {
+        "latin_word": "in",
+        "start": 135.44,
+        "end": 135.64,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Āfricā",
+        "start": 135.64,
+        "end": 136.06,
+        "whisper_heard": "Africa"
+      },
+      {
+        "latin_word": "elephantī",
+        "start": 136.06,
+        "end": 136.44,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 136.44,
+        "end": 137.22,
+        "whisper_heard": "Elefanti sunt."
+      },
+      {
+        "latin_word": "Suntne",
+        "start": 137.46,
+        "end": 138.28,
+        "whisper_heard": "Sunt"
+      },
+      {
+        "latin_word": "elephantī",
+        "start": 138.28,
+        "end": 139.06,
+        "whisper_heard": "elefanti"
+      },
+      {
+        "latin_word": "in",
+        "start": 139.06,
+        "end": 139.34,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Āsiā?",
+        "start": 139.34,
+        "end": 139.7,
+        "whisper_heard": "Asia?"
+      },
+      {
+        "latin_word": "In",
+        "start": 139.96,
+        "end": 140.66,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "Āsiā",
+        "start": 140.66,
+        "end": 141.06,
+        "whisper_heard": "Asia"
+      },
+      {
+        "latin_word": "quoque",
+        "start": 141.06,
+        "end": 141.46,
+        "whisper_heard": "quoque"
+      },
+      {
+        "latin_word": "elephantī",
+        "start": 141.46,
+        "end": 142.2,
+        "whisper_heard": "elefanti"
+      },
+      {
+        "latin_word": "sunt.",
+        "start": 142.2,
+        "end": 142.56,
+        "whisper_heard": "sunt."
+      },
+      {
+        "latin_word": "Alexandrīa",
+        "start": 143.28,
+        "end": 143.72,
+        "whisper_heard": "Alexandria"
+      },
+      {
+        "latin_word": "est",
+        "start": 143.72,
+        "end": 144.16,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 144.16,
+        "end": 144.76,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "magna",
+        "start": 144.76,
+        "end": 145.16,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "in",
+        "start": 145.16,
+        "end": 145.66,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Aegyptō.",
+        "start": 145.66,
+        "end": 147.18,
+        "whisper_heard": "Egipto."
+      },
+      {
+        "latin_word": "Multī",
+        "start": 147.7,
+        "end": 148.14,
+        "whisper_heard": "Molti"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 148.14,
+        "end": 148.58,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "in",
+        "start": 148.58,
+        "end": 148.94,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 148.94,
+        "end": 149.32,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Alexandrīā",
+        "start": 149.32,
+        "end": 150.24,
+        "whisper_heard": "Alexandra"
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 150.24,
+        "end": 151.14,
+        "whisper_heard": "habitant."
+      },
+      {
+        "latin_word": "Aegyptus",
+        "start": 151.86,
+        "end": 152.3,
+        "whisper_heard": "Egiptus"
+      },
+      {
+        "latin_word": "est",
+        "start": 152.3,
+        "end": 152.74,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "terra,",
+        "start": 152.74,
+        "end": 153.0,
+        "whisper_heard": "terra"
+      },
+      {
+        "latin_word": "et",
+        "start": 153.0,
+        "end": 153.52,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Alexandrīa",
+        "start": 153.52,
+        "end": 154.08,
+        "whisper_heard": "Alexandria"
+      },
+      {
+        "latin_word": "est",
+        "start": 154.08,
+        "end": 154.58,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs.",
+        "start": 154.58,
+        "end": 155.58,
+        "whisper_heard": "urbs."
+      },
+      {
+        "latin_word": "In",
+        "start": 155.7,
+        "end": 156.12,
+        "whisper_heard": "In"
+      },
+      {
+        "latin_word": "Āfricā",
+        "start": 156.12,
+        "end": 156.54,
+        "whisper_heard": "Africa"
+      },
+      {
+        "latin_word": "est",
+        "start": 156.54,
+        "end": 156.96,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "Aegyptus.",
+        "start": 156.96,
+        "end": 158.26,
+        "whisper_heard": "Egiptus."
+      },
+      {
+        "latin_word": "Alexandrīa",
+        "start": 158.84,
+        "end": 159.28,
+        "whisper_heard": "Alexandria"
+      },
+      {
+        "latin_word": "est",
+        "start": 159.28,
+        "end": 159.72,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "in",
+        "start": 159.72,
+        "end": 160.54,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Aegyptō,",
+        "start": 160.54,
+        "end": 161.52,
+        "whisper_heard": "Egipto"
+      },
+      {
+        "latin_word": "et",
+        "start": 161.52,
+        "end": 161.76,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Aegyptus",
+        "start": 161.76,
+        "end": 162.52,
+        "whisper_heard": "Egiptus"
+      },
+      {
+        "latin_word": "in",
+        "start": 162.52,
+        "end": 162.7,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Āfricā:",
+        "start": 162.7,
+        "end": 163.14,
+        "whisper_heard": "Africa."
+      },
+      {
+        "latin_word": "ergō",
+        "start": 163.46,
+        "end": 163.9,
+        "whisper_heard": "Ergo"
+      },
+      {
+        "latin_word": "Alexandrīa",
+        "start": 163.9,
+        "end": 164.34,
+        "whisper_heard": "Alexandria"
+      },
+      {
+        "latin_word": "est",
+        "start": 164.34,
+        "end": 164.92,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "in",
+        "start": 164.92,
+        "end": 165.68,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Āfricā.",
+        "start": 165.68,
+        "end": 166.26,
+        "whisper_heard": "Africa."
+      },
+      {
+        "latin_word": "Ītalia",
+        "start": 167.22,
+        "end": 167.66,
+        "whisper_heard": "Italia"
+      },
+      {
+        "latin_word": "et",
+        "start": 167.66,
+        "end": 168.1,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Columbia",
+        "start": 168.1,
+        "end": 168.42,
+        "whisper_heard": "Colombia"
+      },
+      {
+        "latin_word": "et",
+        "start": 168.42,
+        "end": 168.76,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Aegyptus",
+        "start": 168.76,
+        "end": 169.84,
+        "whisper_heard": "Egiptus"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 169.84,
+        "end": 170.08,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "terrae.",
+        "start": 170.08,
+        "end": 170.74,
+        "whisper_heard": "terrae."
+      },
+      {
+        "latin_word": "Eurōpa",
+        "start": 170.98,
+        "end": 171.42,
+        "whisper_heard": "Europa"
+      },
+      {
+        "latin_word": "et",
+        "start": 171.42,
+        "end": 171.86,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "America",
+        "start": 171.86,
+        "end": 172.26,
+        "whisper_heard": "America"
+      },
+      {
+        "latin_word": "et",
+        "start": 172.26,
+        "end": 172.7,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "Āfrica",
+        "start": 172.7,
+        "end": 173.5,
+        "whisper_heard": "Africa"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 173.5,
+        "end": 173.94,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "terrae",
+        "start": 173.94,
+        "end": 174.5,
+        "whisper_heard": "terrae"
+      },
+      {
+        "latin_word": "continentēs.",
+        "start": 174.5,
+        "end": 175.52,
+        "whisper_heard": "continentes."
+      },
+      {
+        "latin_word": "Multī",
+        "start": 176.26,
+        "end": 176.48,
+        "whisper_heard": "Molti"
+      },
+      {
+        "latin_word": "hominēs",
+        "start": 176.48,
+        "end": 176.7,
+        "whisper_heard": "homines"
+      },
+      {
+        "latin_word": "in",
+        "start": 176.7,
+        "end": 177.08,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 177.08,
+        "end": 177.44,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Alexandrīā",
+        "start": 177.44,
+        "end": 178.26,
+        "whisper_heard": "Alexandria"
+      },
+      {
+        "latin_word": "et",
+        "start": 178.26,
+        "end": 178.88,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "in",
+        "start": 178.88,
+        "end": 179.04,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 179.04,
+        "end": 179.44,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Bogotā",
+        "start": 179.44,
+        "end": 179.82,
+        "whisper_heard": "Bogota"
+      },
+      {
+        "latin_word": "et",
+        "start": 179.82,
+        "end": 180.18,
+        "whisper_heard": "et"
+      },
+      {
+        "latin_word": "in",
+        "start": 180.18,
+        "end": 180.4,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "urbe",
+        "start": 180.4,
+        "end": 180.86,
+        "whisper_heard": "urbe"
+      },
+      {
+        "latin_word": "Rōmā",
+        "start": 180.86,
+        "end": 181.22,
+        "whisper_heard": "Roma"
+      },
+      {
+        "latin_word": "habitant.",
+        "start": 181.22,
+        "end": 181.88,
+        "whisper_heard": "habitant."
+      },
+      {
+        "latin_word": "Novum",
+        "start": 182.36,
+        "end": 182.8,
+        "whisper_heard": "Novum"
+      },
+      {
+        "latin_word": "Eborācum",
+        "start": 182.8,
+        "end": 183.24,
+        "whisper_heard": "Eboracum"
+      },
+      {
+        "latin_word": "est",
+        "start": 183.24,
+        "end": 183.9,
+        "whisper_heard": "est"
+      },
+      {
+        "latin_word": "urbs",
+        "start": 183.9,
+        "end": 184.22,
+        "whisper_heard": "urbs"
+      },
+      {
+        "latin_word": "magna",
+        "start": 184.22,
+        "end": 184.66,
+        "whisper_heard": "magna"
+      },
+      {
+        "latin_word": "in",
+        "start": 184.66,
+        "end": 185.16,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Cīvitātibus",
+        "start": 185.16,
+        "end": 185.8,
+        "whisper_heard": "civitatibus"
+      },
+      {
+        "latin_word": "Foederātīs",
+        "start": 185.8,
+        "end": 186.42,
+        "whisper_heard": "foederatis"
+      },
+      {
+        "latin_word": "Americae.",
+        "start": 186.42,
+        "end": 187.92,
+        "whisper_heard": "Americae."
+      },
+      {
+        "latin_word": "Novum",
+        "start": 188.72,
+        "end": 189.16,
+        "whisper_heard": "Novum"
+      },
+      {
+        "latin_word": "Eborācum",
+        "start": 189.16,
+        "end": 189.6,
+        "whisper_heard": "Eboracum"
+      },
+      {
+        "latin_word": "in",
+        "start": 189.6,
+        "end": 190.24,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "Cīvitātibus",
+        "start": 190.24,
+        "end": 190.7,
+        "whisper_heard": "civitatus"
+      },
+      {
+        "latin_word": "Foederātīs",
+        "start": 190.7,
+        "end": 191.16,
+        "whisper_heard": "foederatis"
+      },
+      {
+        "latin_word": "situm",
+        "start": 191.16,
+        "end": 193.98,
+        "whisper_heard": "situm"
+      },
+      {
+        "latin_word": "est.",
+        "start": 193.98,
+        "end": 194.78,
+        "whisper_heard": "est."
+      },
+      {
+        "latin_word": "Cīvitātēs",
+        "start": 197.28,
+        "end": 197.61,
+        "whisper_heard": "Americae"
+      },
+      {
+        "latin_word": "Foederātae",
+        "start": 197.61,
+        "end": 197.94,
+        "whisper_heard": "sunt"
+      },
+      {
+        "latin_word": "Americae",
+        "start": 197.94,
+        "end": 198.1,
+        "whisper_heard": "in"
+      },
+      {
+        "latin_word": "sunt",
+        "start": 198.1,
+        "end": 198.42,
+        "whisper_heard": "America."
+      },
+      {
+        "latin_word": "in",
+        "start": 198.42,
+        "end": 198.76,
+        "whisper_heard": "Americae"
+      },
+      {
+        "latin_word": "Americā.",
+        "start": 198.76,
+        "end": 200.16,
+        "whisper_heard": "sunt"
+      }
+    ]
+  }
+}

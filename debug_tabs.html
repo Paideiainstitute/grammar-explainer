@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Debug Tabs</title>
+  <style>
+    body { font-family: monospace; padding: 20px; }
+    .pass { color: green; }
+    .fail { color: red; }
+  </style>
+</head>
+<body>
+  <h2>Tab Debug Page</h2>
+  <div id="results"></div>
+  
+  <script>
+    const results = document.getElementById('results');
+    
+    function log(msg, pass = true) {
+      const div = document.createElement('div');
+      div.className = pass ? 'pass' : 'fail';
+      div.textContent = (pass ? '✓ ' : '✗ ') + msg;
+      results.appendChild(div);
+    }
+    
+    // Check if main page elements exist
+    fetch('index.html')
+      .then(r => r.text())
+      .then(html => {
+        log('index.html loaded');
+        
+        // Check for tab elements
+        const hasGlossesTab = html.includes('data-tab="glosses"');
+        const hasGrammarTab = html.includes('data-tab="grammar"');
+        const hasGlossesContent = html.includes('id="glossesTabContent"');
+        const hasGrammarContent = html.includes('id="grammarTabContent"');
+        
+        log('Has glosses tab button: ' + hasGlossesTab, hasGlossesTab);
+        log('Has grammar tab button: ' + hasGrammarTab, hasGrammarTab);
+        log('Has glosses content div: ' + hasGlossesContent, hasGlossesContent);
+        log('Has grammar content div: ' + hasGrammarContent, hasGrammarContent);
+      });
+    
+    // Check script.js
+    fetch('script.js')
+      .then(r => r.text())
+      .then(js => {
+        log('script.js loaded');
+        
+        const hasInitTabs = js.includes('function initializeTabs()');
+        const hasTabSwitching = js.includes('Tab switching');
+        const hasInitCall = js.includes('initializeTabs()');
+        const hasRenderGrammar = js.includes('renderGrammarTab()');
+        
+        log('Has initializeTabs function: ' + hasInitTabs, hasInitTabs);
+        log('Has tab switching code: ' + hasTabSwitching, hasTabSwitching);
+        log('Has initializeTabs() call: ' + hasInitCall, hasInitCall);
+        log('Has renderGrammarTab() call: ' + hasRenderGrammar, hasRenderGrammar);
+      });
+    
+    // Check styles.css
+    fetch('styles.css')
+      .then(r => r.text())
+      .then(css => {
+        log('styles.css loaded');
+        
+        const hasTabsCSS = css.includes('.glosses-tabs');
+        const hasTabContentCSS = css.includes('.tab-content');
+        const hasActiveCSS = css.includes('.tab-content.active');
+        
+        log('Has .glosses-tabs CSS: ' + hasTabsCSS, hasTabsCSS);
+        log('Has .tab-content CSS: ' + hasTabContentCSS, hasTabContentCSS);
+        log('Has .tab-content.active CSS: ' + hasActiveCSS, hasActiveCSS);
+      });
+  </script>
+</body>
+</html>
